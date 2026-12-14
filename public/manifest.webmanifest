@@ -1,0 +1,13 @@
+{
+  "name": "Prostuti — পড়াশোনায় প্রতিদিন এক ধাপ এগিয়ে",
+  "short_name": "Prostuti",
+  "description": "বাংলায় স্মার্ট পড়াশোনা ও পরীক্ষার প্রস্তুতি",
+  "start_url": "/dashboard",
+  "display": "standalone",
+  "background_color": "#f7f9f6",
+  "theme_color": "#176b52",
+  "lang": "bn",
+  "icons": [
+    { "src": "/prostuti-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

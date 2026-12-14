@@ -1,0 +1,132 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+.dark {
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: #f6f8f5;
+  background-image:
+    radial-gradient(at 10% 0%, rgba(21, 104, 79, 0.07) 0px, transparent 48%),
+    radial-gradient(at 92% 8%, rgba(244, 183, 64, 0.08) 0px, transparent 42%);
+  background-attachment: fixed;
+  color: #102822;
+  font-family: "Noto Sans Bengali", "Hind Siliguri", "Kalpurush", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.dark body {
+  background-color: #0b1411;
+  background-image:
+    radial-gradient(at 15% 0%, rgba(21, 104, 79, 0.18) 0px, transparent 50%),
+    radial-gradient(at 90% 10%, rgba(244, 183, 64, 0.06) 0px, transparent 40%);
+  color: #ebf3ef;
+}
+
+button, input, select, textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid #15684f;
+  outline-offset: 2px;
+}
+
+.surface {
+  background-color: #ffffff;
+  border-color: rgba(16, 40, 34, 0.08);
+}
+
+.dark .surface {
+  background-color: #13201c;
+  border-color: rgba(235, 243, 239, 0.09);
+  color: #ebf3ef;
+}
+
+.muted {
+  color: #5c7069;
+}
+
+.dark .muted {
+  color: #9bb0a7;
+}
+
+.soft-bg {
+  background-color: #eef6f1;
+}
+
+.dark .soft-bg {
+  background-color: #192b24;
+}
+
+.dark input,
+.dark textarea,
+.dark select {
+  background-color: #0f1b17;
+  border-color: rgba(235, 243, 239, 0.14);
+  color: #ebf3ef;
+}
+
+.dark input::placeholder,
+.dark textarea::placeholder {
+  color: #6b8078;
+}
+
+.nav-link {
+  color: #4f635c;
+}
+
+.dark .nav-link {
+  color: #b7c9c1;
+}
+
+.divider {
+  border-color: rgba(16, 40, 34, 0.07);
+}
+
+.dark .divider {
+  border-color: rgba(235, 243, 239, 0.08);
+}
+
+/* Custom thin scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(21, 104, 79, 0.22);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(21, 104, 79, 0.4);
+}
